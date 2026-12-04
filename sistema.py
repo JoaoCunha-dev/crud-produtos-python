@@ -83,7 +83,6 @@ def atualizar_produto():
                 break
         except ValueError:
             print('Por favor, digite um valor numérico para o preço.')
-e
     while True:
         novo_estoque = input('Novo estoque (deixe vazio para manter atual): ').strip()
         if novo_estoque == '':
